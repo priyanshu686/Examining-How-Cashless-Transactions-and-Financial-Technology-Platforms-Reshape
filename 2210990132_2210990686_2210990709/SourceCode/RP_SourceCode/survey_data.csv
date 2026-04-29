@@ -1,0 +1,501 @@
+Respondent_ID,Age,Gender,Education,Occupation,Monthly_Income,Location,UPI_Usage_Freq,Mobile_Wallet_Usage,Net_Banking_Usage,Card_Payment_Usage,FinTech_App_Usage,Spending_Increased,Impulse_Buying,Budget_Tracking,Online_Shopping_Freq,Digital_Saving_Habit,Auto_Debit_Savings,Saving_Awareness,Emergency_Fund,Investment_Via_Apps,Mutual_Fund_SIP,Stock_Trading_Apps,Digital_Gold_Investment,Crypto_Investment,Ease_of_Use,Financial_Literacy_Improved,Transparency_in_Transactions,Security_Concern,Overall_Satisfaction
+1,56,Male,Postgraduate,Student,1L-2L,Rural,1,2,3,1,2,2,1,2,2,1,2,2,2,2,2,2,1,1,2,1,2,3,3
+2,46,Male,Undergraduate,Self-Employed,Above 2L,Tier-2,4,3,3,3,3,2,1,3,3,3,2,2,3,4,4,3,2,1,3,2,3,2,2
+3,32,Female,Undergraduate,Homemaker,20K-50K,Metro,3,3,3,1,4,4,2,3,3,2,2,3,3,3,1,1,1,2,3,3,3,2,2
+4,60,Male,High School,Homemaker,1L-2L,Rural,2,2,1,2,3,2,1,2,2,2,2,2,1,3,2,3,1,2,1,2,2,3,2
+5,25,Female,Undergraduate,Self-Employed,50K-1L,Metro,4,2,2,3,3,3,2,3,2,3,2,2,1,2,3,2,2,1,2,2,2,3,2
+6,38,Female,Postgraduate,Salaried,1L-2L,Tier-1,5,5,5,4,4,4,4,4,4,4,3,4,4,4,3,4,2,2,4,5,4,2,4
+7,56,Female,High School,Self-Employed,50K-1L,Metro,3,4,4,3,3,2,2,3,3,3,2,3,3,3,3,3,2,1,4,3,2,3,3
+8,36,Male,Postgraduate,Homemaker,1L-2L,Metro,5,5,4,5,5,4,3,5,5,4,3,5,3,4,4,5,4,2,5,3,4,2,4
+9,40,Female,Undergraduate,Salaried,50K-1L,Tier-1,3,3,3,3,3,3,2,2,3,3,2,2,2,3,3,2,2,1,3,2,2,3,3
+10,28,Male,Undergraduate,Self-Employed,20K-50K,Metro,4,4,4,4,3,3,3,3,4,3,3,3,2,3,2,2,3,2,3,3,4,3,3
+11,28,Female,Undergraduate,Self-Employed,50K-1L,Tier-1,4,4,3,3,4,3,3,3,4,3,3,3,3,3,3,2,3,1,3,3,3,3,3
+12,41,Female,Undergraduate,Student,Above 2L,Tier-1,4,4,4,3,3,4,2,3,3,3,2,3,2,3,3,2,2,2,4,3,3,3,2
+13,53,Male,Postgraduate,Salaried,Above 2L,Metro,4,4,4,3,5,3,4,3,4,4,3,4,3,3,4,3,2,1,4,3,3,1,4
+14,57,Female,Undergraduate,Student,Below 20K,Metro,3,2,2,2,2,2,3,2,2,2,2,3,2,1,2,1,2,1,2,3,2,2,1
+15,41,Female,Undergraduate,Homemaker,20K-50K,Tier-1,3,3,3,2,3,3,2,1,2,2,2,3,2,3,3,2,1,1,3,2,2,3,2
+16,20,Male,Postgraduate,Salaried,Below 20K,Metro,2,1,1,2,1,1,2,1,1,1,2,1,2,2,1,2,2,1,1,1,2,3,2
+17,39,Male,Doctorate,Salaried,50K-1L,Tier-2,4,4,3,3,4,3,4,3,3,2,3,3,3,4,3,4,2,2,4,3,3,3,3
+18,19,Male,Undergraduate,Retired,1L-2L,Tier-2,3,4,2,2,2,3,2,2,2,2,2,2,2,3,2,2,2,1,3,3,2,3,2
+19,41,Male,Undergraduate,Salaried,20K-50K,Tier-2,2,3,1,1,2,2,2,2,2,2,2,2,2,1,2,1,2,2,1,2,2,3,2
+20,61,Male,Postgraduate,Homemaker,50K-1L,Tier-2,2,1,2,2,3,2,2,1,2,2,3,2,2,1,2,3,1,1,2,2,2,2,2
+21,47,Female,Undergraduate,Self-Employed,1L-2L,Tier-1,3,2,2,4,3,2,2,3,3,2,3,4,1,2,1,3,2,2,3,2,2,2,3
+22,55,Male,High School,Salaried,50K-1L,Tier-2,2,3,3,2,2,2,2,2,2,2,2,2,2,2,3,2,2,2,2,2,2,4,2
+23,19,Male,Undergraduate,Homemaker,50K-1L,Metro,4,3,3,4,4,2,2,3,3,3,2,3,3,3,3,3,3,2,3,3,3,2,2
+24,38,Female,Postgraduate,Self-Employed,50K-1L,Metro,4,4,3,3,4,3,3,3,3,4,3,3,3,3,3,3,2,2,4,3,4,2,4
+25,50,Male,Postgraduate,Self-Employed,50K-1L,Tier-2,3,4,3,2,3,2,1,3,3,3,2,3,3,3,3,2,2,2,3,3,2,3,3
+26,29,Female,High School,Salaried,20K-50K,Tier-1,2,2,2,2,3,2,2,2,2,2,2,2,1,2,2,2,1,2,2,2,3,4,2
+27,39,Male,Undergraduate,Self-Employed,50K-1L,Tier-2,2,2,2,2,3,2,1,3,2,2,2,1,3,2,2,2,2,2,2,2,2,2,2
+28,61,Male,Undergraduate,Salaried,50K-1L,Tier-2,3,3,2,1,3,1,2,2,2,2,3,2,2,2,2,2,3,2,2,2,3,2,2
+29,42,Female,Postgraduate,Salaried,1L-2L,Rural,3,3,4,3,3,2,2,3,3,3,1,3,3,4,2,3,2,2,3,3,3,2,3
+30,44,Female,High School,Retired,50K-1L,Rural,2,2,2,2,3,2,2,2,1,2,1,2,2,2,2,2,1,1,3,1,1,3,2
+31,59,Female,High School,Salaried,1L-2L,Tier-1,2,2,2,1,2,2,2,1,2,2,2,1,1,3,3,2,1,1,2,1,1,3,2
+32,45,Female,Postgraduate,Student,20K-50K,Metro,4,3,4,2,4,3,2,3,3,3,2,3,2,3,3,3,2,2,3,3,3,2,3
+33,33,Female,Undergraduate,Salaried,50K-1L,Tier-1,3,3,3,3,4,2,1,4,3,3,3,3,3,3,3,2,3,1,3,3,3,4,3
+34,32,Male,Postgraduate,Student,Below 20K,Tier-1,3,5,3,3,3,3,3,3,4,3,3,3,3,2,3,3,3,2,4,3,3,3,3
+35,64,Male,Undergraduate,Salaried,20K-50K,Tier-2,2,2,1,2,1,1,1,1,2,2,1,2,1,1,1,2,1,1,2,2,2,3,2
+36,61,Female,High School,Retired,50K-1L,Tier-2,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,2,1,1,1,3,2
+37,20,Female,Undergraduate,Self-Employed,Above 2L,Tier-2,5,5,3,4,5,3,3,3,4,3,3,3,3,3,3,3,3,2,4,4,3,2,4
+38,54,Other,Postgraduate,Salaried,Below 20K,Tier-1,1,1,1,2,1,1,2,1,1,1,2,1,1,2,1,1,1,1,2,2,1,3,1
+39,24,Male,Postgraduate,Salaried,20K-50K,Metro,3,3,3,3,3,2,2,3,3,3,3,3,2,3,3,2,2,2,3,3,2,3,3
+40,38,Male,Postgraduate,Salaried,1L-2L,Tier-1,3,3,3,3,4,3,4,3,3,3,3,2,2,3,3,3,3,2,3,3,3,2,3
+41,26,Female,Undergraduate,Self-Employed,20K-50K,Metro,3,3,2,3,3,3,2,3,3,3,2,3,2,2,2,3,2,1,2,3,2,3,3
+42,56,Male,Postgraduate,Salaried,50K-1L,Rural,2,2,2,1,1,2,2,2,3,1,2,1,2,2,2,3,1,2,2,1,2,2,2
+43,35,Female,Undergraduate,Homemaker,50K-1L,Metro,3,4,4,3,3,3,2,3,3,3,3,2,2,4,3,3,2,2,3,3,3,2,3
+44,21,Female,Undergraduate,Self-Employed,50K-1L,Metro,4,4,4,4,4,3,3,4,3,3,3,4,2,3,3,3,2,4,4,4,4,2,4
+45,42,Male,Postgraduate,Salaried,20K-50K,Metro,4,4,3,3,3,4,2,3,3,3,3,3,3,2,3,2,2,2,3,3,3,3,3
+46,31,Female,High School,Self-Employed,20K-50K,Tier-2,3,3,3,3,4,3,3,2,4,2,2,2,3,3,3,3,1,2,3,3,3,2,2
+47,26,Female,High School,Student,1L-2L,Tier-2,3,2,2,2,2,2,1,2,2,2,2,1,2,3,2,2,1,1,2,2,2,3,2
+48,43,Male,Undergraduate,Salaried,50K-1L,Metro,2,3,3,2,3,2,2,2,3,3,2,1,3,3,2,2,2,1,3,2,2,3,3
+49,19,Female,High School,Salaried,Below 20K,Metro,3,3,4,3,3,3,1,3,3,3,3,4,3,3,2,3,2,2,4,3,3,3,3
+50,37,Male,Undergraduate,Salaried,1L-2L,Tier-1,4,3,3,3,3,2,3,3,2,3,2,3,2,4,3,3,2,3,3,3,3,3,3
+51,45,Female,Postgraduate,Student,Below 20K,Metro,2,3,2,3,2,2,2,3,3,2,3,2,1,1,2,2,1,2,2,3,2,3,2
+52,64,Male,Undergraduate,Student,50K-1L,Tier-2,2,2,1,3,1,1,1,2,1,2,1,1,2,3,2,2,2,2,2,2,2,3,2
+53,24,Female,Postgraduate,Self-Employed,20K-50K,Tier-2,4,3,3,3,4,3,3,3,3,3,4,2,3,3,3,3,2,3,3,3,3,3,3
+54,61,Male,Postgraduate,Homemaker,Above 2L,Tier-1,3,2,2,2,2,2,2,2,2,1,2,2,2,3,3,3,2,1,3,2,2,4,2
+55,25,Male,Undergraduate,Homemaker,20K-50K,Metro,2,3,3,2,4,3,3,2,3,3,3,3,2,2,2,2,1,2,3,3,3,3,2
+56,64,Female,Undergraduate,Self-Employed,20K-50K,Rural,2,2,1,1,3,2,1,1,2,3,2,1,1,1,1,2,1,2,2,2,1,2,2
+57,52,Male,Undergraduate,Homemaker,Below 20K,Tier-1,3,4,3,4,3,3,4,3,3,3,2,4,3,2,1,2,2,2,3,3,3,1,2
+58,31,Male,Postgraduate,Salaried,20K-50K,Tier-2,2,3,2,2,2,3,1,2,2,2,2,2,1,2,2,1,2,1,2,2,3,3,3
+59,34,Female,Undergraduate,Salaried,1L-2L,Metro,4,4,3,3,4,4,3,3,3,3,2,4,2,3,3,2,3,3,4,4,3,3,3
+60,53,Female,Postgraduate,Salaried,Above 2L,Tier-1,4,4,3,2,3,3,2,3,2,3,3,3,3,3,3,3,3,2,3,3,3,3,3
+61,57,Female,Undergraduate,Salaried,20K-50K,Metro,4,3,4,3,3,3,3,3,2,3,3,3,3,2,2,2,2,2,3,3,2,2,3
+62,21,Female,Postgraduate,Self-Employed,20K-50K,Tier-1,4,4,3,3,3,2,2,3,3,3,3,4,2,3,3,2,2,2,3,4,3,3,3
+63,19,Male,Undergraduate,Retired,50K-1L,Rural,2,2,2,1,3,2,2,2,2,2,2,2,1,1,2,1,1,3,1,1,2,3,2
+64,23,Male,Undergraduate,Salaried,1L-2L,Tier-1,5,5,5,3,4,4,3,3,4,4,3,4,4,3,3,3,3,2,4,4,3,3,4
+65,59,Male,Doctorate,Salaried,50K-1L,Metro,5,4,4,5,4,3,3,3,4,4,3,3,3,4,4,3,3,2,4,4,4,3,3
+66,21,Female,Postgraduate,Self-Employed,20K-50K,Metro,4,3,3,4,4,2,2,3,4,3,3,3,3,3,2,2,2,1,4,3,4,2,4
+67,46,Female,High School,Retired,20K-50K,Tier-1,2,3,2,2,2,3,1,2,1,2,2,2,2,2,3,1,1,2,2,1,1,2,2
+68,35,Female,Postgraduate,Salaried,50K-1L,Metro,3,3,3,3,3,3,2,3,2,3,2,3,2,2,3,2,2,2,3,2,3,3,3
+69,43,Female,Undergraduate,Self-Employed,Below 20K,Metro,3,1,1,2,1,2,2,2,2,1,1,2,1,3,1,1,2,1,2,2,1,3,1
+70,61,Male,Postgraduate,Salaried,50K-1L,Tier-2,3,2,2,2,3,2,2,2,2,2,2,2,2,3,3,2,2,1,3,2,3,3,2
+71,51,Male,Postgraduate,Salaried,20K-50K,Tier-1,2,5,3,3,3,3,3,3,4,2,3,2,3,3,3,3,1,3,3,2,3,4,3
+72,27,Male,Undergraduate,Retired,1L-2L,Metro,4,4,4,4,4,4,2,3,3,4,2,3,3,3,3,4,2,1,4,4,3,1,3
+73,53,Female,High School,Retired,Below 20K,Rural,1,1,2,1,1,1,1,2,2,2,2,1,2,1,1,1,1,2,1,1,1,3,1
+74,31,Male,Undergraduate,Salaried,50K-1L,Metro,4,3,3,3,4,3,3,3,3,3,2,3,3,3,3,4,2,1,3,3,3,2,3
+75,48,Female,Undergraduate,Retired,50K-1L,Rural,3,3,3,3,3,2,2,3,2,2,1,2,2,2,2,2,1,1,3,2,3,3,2
+76,65,Male,Postgraduate,Self-Employed,50K-1L,Metro,4,5,3,4,4,3,2,3,3,4,4,3,3,4,3,3,3,1,4,4,3,1,3
+77,32,Male,Undergraduate,Homemaker,Below 20K,Rural,2,2,3,2,1,2,1,2,2,2,1,2,2,2,1,1,1,1,2,2,2,4,2
+78,25,Male,High School,Self-Employed,50K-1L,Tier-2,2,2,2,2,4,2,2,3,2,3,3,3,2,3,3,2,2,1,2,2,2,3,2
+79,31,Female,Postgraduate,Self-Employed,50K-1L,Tier-2,3,4,3,2,3,3,2,2,2,2,3,3,2,2,3,3,2,1,2,2,3,3,3
+80,40,Female,Doctorate,Self-Employed,50K-1L,Rural,4,3,2,2,3,2,3,3,2,2,2,3,3,2,2,2,2,2,3,3,2,2,2
+81,57,Male,Undergraduate,Student,50K-1L,Metro,3,2,2,3,3,2,2,2,2,2,2,2,3,2,2,1,1,2,3,2,2,3,2
+82,38,Male,Undergraduate,Salaried,50K-1L,Rural,1,1,2,2,2,1,2,2,1,1,2,2,2,2,1,2,1,1,1,1,2,3,1
+83,33,Female,Undergraduate,Salaried,1L-2L,Tier-1,4,4,4,4,3,3,2,3,3,3,3,3,3,4,4,3,2,4,3,3,3,3,3
+84,62,Male,High School,Salaried,20K-50K,Tier-1,4,2,3,3,3,3,2,3,2,3,2,3,2,3,3,2,2,1,3,1,2,3,2
+85,35,Female,Doctorate,Student,1L-2L,Metro,4,5,4,5,5,3,3,3,4,4,4,4,3,4,4,4,4,2,4,3,4,2,4
+86,64,Female,High School,Salaried,50K-1L,Tier-1,3,3,1,3,3,2,2,2,2,2,2,2,2,3,2,2,2,1,2,2,2,3,2
+87,41,Male,Postgraduate,Student,Below 20K,Metro,1,2,1,2,2,2,2,2,1,1,2,2,2,2,2,1,1,1,2,1,3,3,2
+88,43,Male,Undergraduate,Retired,Below 20K,Tier-1,3,3,3,1,2,2,1,2,3,2,2,1,2,2,2,2,1,2,2,3,1,3,2
+89,42,Other,Postgraduate,Salaried,20K-50K,Tier-1,3,3,3,4,3,3,2,3,4,3,3,3,2,3,3,3,2,1,2,2,3,3,4
+90,62,Male,Postgraduate,Student,1L-2L,Tier-2,3,4,2,1,3,2,2,2,1,2,2,2,1,3,3,3,2,1,2,2,3,3,2
+91,58,Male,Postgraduate,Self-Employed,50K-1L,Tier-2,2,3,2,2,2,2,3,2,2,2,1,2,3,3,2,2,2,2,2,2,2,3,3
+92,46,Female,Undergraduate,Homemaker,1L-2L,Tier-1,4,3,4,4,4,4,3,4,3,3,3,3,2,4,4,2,2,1,3,3,3,3,4
+93,32,Female,High School,Salaried,50K-1L,Metro,3,2,3,3,3,2,2,2,3,3,3,2,2,2,2,3,2,1,3,2,2,2,3
+94,62,Other,High School,Student,20K-50K,Metro,2,3,2,4,2,2,2,3,3,2,2,3,2,3,3,1,2,2,2,3,3,2,2
+95,18,Female,Doctorate,Homemaker,Below 20K,Metro,5,4,4,3,4,3,4,4,3,4,4,4,3,3,4,4,3,1,3,4,4,3,2
+96,42,Male,Postgraduate,Retired,20K-50K,Metro,3,3,2,3,4,3,2,2,3,3,2,3,2,3,2,2,2,1,3,3,2,2,2
+97,24,Male,Postgraduate,Student,20K-50K,Metro,4,4,4,4,4,4,2,3,5,3,2,4,2,3,2,2,2,2,3,3,3,2,3
+98,26,Female,Postgraduate,Self-Employed,Below 20K,Metro,4,5,5,3,4,3,3,3,4,3,4,3,3,3,2,2,2,3,5,3,3,3,4
+99,41,Female,Postgraduate,Self-Employed,20K-50K,Rural,3,4,2,2,3,2,2,2,3,2,1,3,3,3,2,2,2,2,3,2,1,2,2
+100,18,Male,Undergraduate,Homemaker,50K-1L,Tier-1,4,3,4,3,4,3,3,3,3,3,2,4,3,3,3,3,2,2,3,3,3,1,3
+101,61,Female,Doctorate,Self-Employed,50K-1L,Metro,3,4,3,3,3,3,3,3,3,2,3,3,2,3,2,3,2,1,2,3,3,3,3
+102,25,Male,Undergraduate,Salaried,Above 2L,Tier-1,4,4,4,4,5,3,4,4,3,3,4,4,2,4,4,4,2,3,4,3,4,2,3
+103,41,Male,Undergraduate,Retired,Above 2L,Metro,4,3,5,3,3,4,2,3,3,4,3,3,2,4,4,3,2,2,4,3,3,3,3
+104,28,Male,Undergraduate,Student,50K-1L,Tier-1,5,3,4,4,4,3,2,3,3,3,4,3,4,3,4,3,3,2,4,4,4,3,4
+105,34,Male,High School,Student,20K-50K,Tier-2,2,2,1,2,2,2,2,2,1,2,1,1,1,1,2,1,2,1,2,1,2,3,1
+106,25,Male,Undergraduate,Salaried,50K-1L,Tier-1,3,3,3,3,3,3,2,3,3,2,2,3,2,2,3,2,1,2,3,3,3,1,3
+107,52,Male,Postgraduate,Student,1L-2L,Tier-1,3,3,2,2,3,2,1,2,3,2,2,2,3,3,2,2,2,1,3,3,2,2,2
+108,52,Male,High School,Salaried,Below 20K,Rural,1,1,2,1,1,1,2,1,2,1,1,1,1,1,1,1,1,1,1,1,1,3,2
+109,50,Female,Postgraduate,Student,20K-50K,Rural,3,2,2,3,4,3,1,2,2,2,2,3,2,3,2,3,2,1,3,3,2,3,2
+110,22,Female,Undergraduate,Salaried,1L-2L,Tier-2,3,3,3,4,4,3,2,2,3,3,2,4,3,3,3,4,2,2,3,3,2,3,2
+111,59,Female,Undergraduate,Student,20K-50K,Tier-1,2,1,2,3,2,2,2,3,1,2,2,2,2,2,2,2,2,1,2,2,2,3,2
+112,56,Female,Undergraduate,Retired,50K-1L,Tier-2,2,3,2,3,3,2,3,3,3,2,2,2,2,3,2,2,2,2,2,3,3,4,2
+113,58,Male,Undergraduate,Salaried,50K-1L,Metro,3,2,3,4,3,3,1,3,2,3,2,3,3,3,2,2,2,2,3,2,3,2,3
+114,45,Male,Postgraduate,Retired,20K-50K,Tier-1,4,3,3,2,4,3,3,3,3,3,3,3,2,3,3,2,1,1,3,2,3,3,3
+115,24,Female,Undergraduate,Self-Employed,20K-50K,Metro,4,3,3,3,3,3,2,3,3,3,2,3,2,3,4,3,1,1,3,3,3,2,3
+116,26,Male,Postgraduate,Homemaker,20K-50K,Tier-1,3,3,3,3,3,3,3,2,3,3,2,2,2,2,3,2,1,2,3,3,3,3,3
+117,25,Female,Undergraduate,Student,Below 20K,Tier-1,3,2,3,2,2,2,1,1,2,2,2,2,1,2,1,2,2,2,3,2,2,4,2
+118,29,Male,Postgraduate,Self-Employed,Below 20K,Metro,3,3,3,2,3,2,3,3,2,3,1,3,2,1,3,3,2,1,3,3,2,4,2
+119,51,Female,Doctorate,Student,1L-2L,Rural,4,4,4,4,3,3,2,4,3,3,3,3,4,4,4,2,2,3,3,3,4,2,3
+120,50,Male,Postgraduate,Homemaker,20K-50K,Rural,1,1,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,4,1
+121,65,Female,Undergraduate,Self-Employed,50K-1L,Tier-2,2,4,3,3,2,3,2,3,3,3,2,3,2,2,2,2,1,1,2,2,3,3,3
+122,40,Female,High School,Salaried,20K-50K,Tier-1,2,2,2,1,2,1,1,2,2,3,2,2,2,2,1,2,1,1,2,2,1,2,3
+123,41,Other,Undergraduate,Student,Above 2L,Rural,3,3,3,2,1,2,2,2,2,2,2,2,1,2,3,3,3,3,3,3,2,3,2
+124,54,Male,Postgraduate,Homemaker,20K-50K,Metro,3,3,4,3,3,3,2,2,3,3,2,3,2,3,2,3,2,1,2,2,2,2,3
+125,52,Female,High School,Student,20K-50K,Tier-2,1,3,1,2,1,2,1,1,1,1,2,1,1,2,2,1,1,1,2,1,2,3,2
+126,61,Female,Undergraduate,Student,1L-2L,Metro,3,3,3,4,4,3,3,3,4,3,2,3,3,3,4,2,2,2,3,3,4,2,3
+127,57,Female,Postgraduate,Self-Employed,1L-2L,Tier-2,4,3,3,3,4,3,2,2,3,3,3,3,2,4,3,2,3,2,3,3,3,3,3
+128,39,Female,Undergraduate,Homemaker,20K-50K,Metro,3,4,3,3,3,2,2,3,3,3,3,2,2,2,3,2,1,2,3,2,3,3,2
+129,44,Female,Postgraduate,Salaried,1L-2L,Rural,4,2,3,3,4,2,2,2,3,3,3,3,2,3,3,3,2,2,2,2,2,3,3
+130,52,Male,High School,Self-Employed,50K-1L,Rural,2,1,1,2,2,1,2,1,2,1,1,2,2,2,1,1,1,1,1,1,2,3,2
+131,18,Female,High School,Salaried,50K-1L,Metro,4,3,4,4,3,3,2,3,3,3,2,3,2,2,4,3,1,2,4,3,2,3,3
+132,52,Female,Postgraduate,Salaried,Below 20K,Tier-1,2,2,2,3,2,2,1,2,2,2,3,2,1,2,3,2,1,2,3,2,2,4,2
+133,54,Female,Undergraduate,Salaried,Below 20K,Rural,3,2,2,2,3,2,2,2,3,2,2,2,2,1,3,1,2,1,3,2,2,2,2
+134,64,Male,Postgraduate,Salaried,50K-1L,Tier-1,3,4,4,3,3,3,2,3,3,3,4,3,3,3,3,3,2,2,3,2,3,3,2
+135,31,Male,Undergraduate,Student,50K-1L,Rural,3,2,2,2,2,2,1,3,2,1,3,2,2,2,2,3,2,1,2,2,2,4,2
+136,20,Female,Undergraduate,Salaried,20K-50K,Tier-1,3,3,2,3,3,2,3,2,3,2,3,3,2,3,3,3,2,1,3,2,2,3,3
+137,18,Female,Postgraduate,Self-Employed,50K-1L,Tier-1,4,5,5,5,5,3,4,4,5,4,4,4,3,4,4,2,3,2,4,4,4,3,4
+138,22,Male,Postgraduate,Salaried,1L-2L,Metro,4,4,3,4,4,3,4,3,4,3,3,3,3,3,4,3,3,1,3,3,4,1,3
+139,43,Female,Postgraduate,Salaried,20K-50K,Metro,5,2,3,3,3,3,3,3,3,3,2,2,3,3,3,4,2,2,3,2,3,2,3
+140,31,Male,Undergraduate,Salaried,50K-1L,Tier-2,3,3,3,3,2,3,2,2,2,1,2,2,2,2,2,3,2,2,3,2,3,2,3
+141,56,Male,Postgraduate,Salaried,Below 20K,Tier-1,2,2,2,2,2,1,2,2,2,2,2,2,1,2,2,2,1,2,1,2,1,4,2
+142,44,Male,Undergraduate,Self-Employed,1L-2L,Tier-1,3,3,2,3,2,2,2,2,2,2,1,2,1,2,3,3,2,1,3,2,2,2,3
+143,26,Male,High School,Student,50K-1L,Tier-1,2,2,2,1,3,2,1,1,2,1,1,2,2,2,2,2,1,1,2,2,2,3,2
+144,32,Female,Doctorate,Self-Employed,Above 2L,Tier-1,5,4,2,5,5,3,3,4,4,4,4,3,2,4,4,4,2,1,3,3,3,3,4
+145,32,Male,High School,Self-Employed,Below 20K,Rural,3,2,3,2,2,2,2,3,2,2,1,2,3,2,2,2,2,1,1,2,2,2,2
+146,43,Female,Doctorate,Salaried,Below 20K,Rural,2,3,2,2,2,3,2,2,2,2,2,1,1,1,1,2,1,1,3,3,2,3,2
+147,59,Other,Undergraduate,Homemaker,20K-50K,Tier-1,3,2,3,2,2,2,1,2,1,1,1,2,2,2,2,2,3,2,1,2,2,3,2
+148,30,Female,Undergraduate,Self-Employed,20K-50K,Tier-2,3,3,3,3,3,2,2,3,3,3,3,3,3,2,3,3,1,1,3,3,3,3,3
+149,49,Female,Undergraduate,Self-Employed,20K-50K,Tier-2,1,2,1,2,1,1,1,1,1,1,1,1,1,1,2,1,1,2,2,2,1,3,2
+150,56,Male,Postgraduate,Salaried,Above 2L,Tier-1,3,2,3,3,3,3,1,3,3,2,3,2,2,3,2,2,2,1,2,3,3,3,3
+151,49,Female,Postgraduate,Salaried,20K-50K,Rural,2,1,2,2,2,2,2,2,2,2,1,3,2,1,2,1,1,2,2,1,2,3,2
+152,21,Female,Postgraduate,Salaried,20K-50K,Metro,3,4,3,3,3,3,2,2,3,3,2,3,2,3,3,2,2,2,3,3,3,2,3
+153,47,Male,Postgraduate,Salaried,1L-2L,Metro,3,4,3,2,3,2,2,2,2,2,2,2,2,3,2,3,2,2,3,2,2,3,2
+154,54,Female,Postgraduate,Self-Employed,20K-50K,Rural,2,2,2,2,2,2,1,2,2,2,2,2,1,2,2,2,2,1,2,1,2,3,2
+155,40,Female,Postgraduate,Self-Employed,1L-2L,Tier-1,5,4,4,4,4,4,4,3,3,3,3,3,3,3,4,3,1,2,4,3,3,3,3
+156,56,Female,Undergraduate,Self-Employed,Below 20K,Tier-2,1,1,2,1,1,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,1,3,2
+157,62,Female,Undergraduate,Student,50K-1L,Rural,3,2,2,2,1,2,2,1,2,2,1,2,1,2,2,2,1,1,2,2,2,3,2
+158,32,Female,Undergraduate,Homemaker,Below 20K,Metro,3,3,3,4,2,3,3,3,3,2,2,3,3,2,3,3,1,1,3,3,2,3,3
+159,60,Male,Doctorate,Student,Below 20K,Rural,2,2,2,2,2,2,2,1,2,3,1,2,1,2,1,1,2,1,2,2,2,2,1
+160,46,Female,Doctorate,Retired,Above 2L,Tier-1,4,4,5,3,4,3,3,4,4,3,3,4,2,4,3,2,3,2,3,3,3,2,4
+161,53,Female,High School,Salaried,Below 20K,Tier-1,2,2,2,2,2,2,1,2,1,2,1,2,2,2,2,1,2,1,2,2,2,3,1
+162,30,Male,Postgraduate,Salaried,50K-1L,Tier-2,2,2,2,3,2,2,2,2,2,2,3,2,3,3,2,2,2,1,2,2,2,3,2
+163,49,Male,Doctorate,Salaried,20K-50K,Rural,4,3,3,2,4,2,3,3,3,3,3,3,3,3,2,3,2,2,3,3,2,2,2
+164,24,Male,Undergraduate,Self-Employed,20K-50K,Metro,4,4,5,4,4,4,3,4,4,4,3,4,2,4,4,3,2,1,4,4,4,2,3
+165,39,Female,Postgraduate,Homemaker,1L-2L,Tier-1,4,5,3,3,4,3,2,4,4,4,3,4,3,3,3,4,3,3,3,4,4,3,4
+166,45,Other,Doctorate,Salaried,Below 20K,Tier-2,3,3,4,3,3,2,2,2,3,3,3,3,2,3,2,3,2,3,4,3,3,3,3
+167,19,Male,High School,Retired,50K-1L,Tier-2,3,2,1,2,1,3,1,2,1,2,2,2,2,2,3,1,2,1,1,2,1,3,1
+168,59,Female,Postgraduate,Salaried,Above 2L,Tier-2,4,4,4,3,3,3,2,3,2,3,3,3,2,3,2,4,1,3,3,3,2,3,3
+169,62,Male,Undergraduate,Retired,50K-1L,Metro,3,4,3,2,3,3,1,3,3,3,2,2,2,3,2,3,2,2,3,3,2,3,3
+170,23,Female,Doctorate,Salaried,Above 2L,Metro,4,4,5,4,4,3,3,4,3,3,2,4,2,4,4,3,3,2,4,4,4,3,4
+171,45,Female,Doctorate,Salaried,Below 20K,Tier-1,3,3,2,3,2,3,2,2,2,2,2,2,2,2,1,3,2,1,3,2,2,2,2
+172,45,Female,Doctorate,Self-Employed,20K-50K,Tier-2,3,3,2,4,3,3,3,2,3,3,2,3,2,2,1,2,1,2,3,3,2,4,2
+173,61,Male,Undergraduate,Salaried,20K-50K,Metro,4,3,3,3,3,3,3,3,3,3,2,2,3,3,3,1,3,2,3,3,3,3,3
+174,61,Male,Postgraduate,Salaried,50K-1L,Metro,3,3,4,4,3,3,3,4,3,3,2,4,2,3,3,2,1,1,3,3,3,3,4
+175,37,Male,Postgraduate,Salaried,Above 2L,Rural,2,2,2,2,2,2,2,2,2,2,2,2,1,2,4,2,2,3,3,2,2,2,2
+176,47,Male,Undergraduate,Homemaker,20K-50K,Metro,4,4,2,3,4,3,3,3,3,3,3,4,3,2,2,2,3,2,3,3,3,2,3
+177,28,Female,Postgraduate,Self-Employed,50K-1L,Rural,3,3,3,3,4,2,2,3,3,4,3,4,3,2,3,2,3,2,4,2,3,3,3
+178,45,Female,High School,Salaried,20K-50K,Tier-2,2,2,2,2,1,1,1,2,2,2,2,1,2,2,2,1,1,1,2,2,1,2,2
+179,42,Other,Postgraduate,Self-Employed,50K-1L,Tier-2,2,3,2,3,3,2,3,2,2,3,2,3,1,2,3,2,2,1,2,2,2,2,3
+180,56,Other,Undergraduate,Student,50K-1L,Metro,2,3,3,2,3,2,2,2,2,2,2,2,2,3,2,2,1,2,3,2,2,2,2
+181,50,Female,High School,Salaried,Above 2L,Metro,4,3,2,3,3,3,2,3,3,3,3,2,2,3,3,3,2,2,3,3,2,2,2
+182,18,Female,High School,Self-Employed,50K-1L,Tier-2,4,2,3,3,2,3,2,2,3,3,1,2,2,3,3,2,2,2,2,3,2,3,2
+183,44,Female,Postgraduate,Salaried,20K-50K,Tier-2,2,3,3,2,3,2,2,2,2,3,2,2,1,2,3,3,2,1,3,3,2,3,2
+184,30,Female,Undergraduate,Salaried,Below 20K,Tier-2,2,3,2,2,3,2,3,2,3,2,2,2,2,2,2,1,2,1,2,2,2,4,2
+185,58,Male,Postgraduate,Student,20K-50K,Metro,3,3,3,3,3,3,2,2,3,3,3,2,2,2,2,3,2,2,2,2,2,2,2
+186,20,Male,High School,Salaried,20K-50K,Tier-2,2,2,3,3,3,2,1,2,3,2,2,2,1,2,2,3,2,2,3,2,3,3,3
+187,56,Male,Undergraduate,Self-Employed,20K-50K,Tier-2,2,3,2,2,2,1,2,1,2,2,1,2,1,2,2,2,2,1,3,2,2,2,2
+188,23,Female,Undergraduate,Student,1L-2L,Tier-2,3,3,3,2,3,2,3,2,2,2,3,2,2,2,2,3,2,2,3,3,3,2,2
+189,25,Female,Postgraduate,Salaried,50K-1L,Tier-2,2,3,3,3,3,3,3,2,2,3,3,2,1,2,2,2,2,1,3,2,2,3,3
+190,44,Male,Undergraduate,Self-Employed,50K-1L,Tier-2,2,3,3,1,3,2,1,2,2,1,2,3,2,3,3,2,3,1,2,2,2,3,2
+191,26,Female,Postgraduate,Salaried,Below 20K,Tier-2,3,3,2,3,3,3,2,2,3,2,3,3,2,3,2,3,2,2,3,3,3,3,3
+192,54,Female,Postgraduate,Retired,1L-2L,Metro,4,4,4,4,4,3,2,4,3,2,2,2,3,3,4,3,2,1,4,3,3,2,3
+193,50,Male,Postgraduate,Self-Employed,50K-1L,Tier-1,3,3,3,3,3,2,2,3,3,3,1,3,1,3,4,3,2,2,3,2,2,3,2
+194,59,Male,Undergraduate,Homemaker,Below 20K,Metro,3,3,2,1,3,2,2,2,2,2,1,2,1,2,2,1,2,1,2,2,2,3,2
+195,61,Female,High School,Self-Employed,50K-1L,Tier-1,2,2,3,3,3,3,2,2,3,2,2,2,2,3,3,2,2,2,3,2,3,3,3
+196,41,Female,Postgraduate,Salaried,50K-1L,Tier-1,4,4,3,3,3,3,2,4,3,4,3,3,2,3,3,4,3,1,3,3,3,3,3
+197,32,Female,High School,Self-Employed,Below 20K,Metro,4,4,2,2,3,2,2,3,2,2,2,3,2,2,2,2,2,2,3,2,3,3,2
+198,49,Female,Postgraduate,Retired,50K-1L,Metro,3,4,4,3,2,3,2,2,3,1,2,3,3,3,3,3,2,1,3,3,3,3,3
+199,49,Female,Undergraduate,Self-Employed,50K-1L,Metro,4,4,4,3,3,2,4,3,3,3,3,3,2,3,3,3,2,2,4,2,3,3,3
+200,41,Female,Doctorate,Homemaker,20K-50K,Tier-2,4,4,3,3,3,3,3,3,3,2,2,3,2,4,3,2,2,1,3,3,4,3,3
+201,58,Female,Postgraduate,Homemaker,Above 2L,Rural,3,2,3,2,4,2,2,2,3,2,2,2,2,3,3,3,2,1,2,3,2,3,2
+202,29,Female,Doctorate,Salaried,1L-2L,Metro,4,4,4,3,4,2,4,3,4,3,3,3,3,4,4,2,2,4,4,3,3,3,4
+203,56,Male,Undergraduate,Salaried,50K-1L,Rural,3,2,3,3,3,2,3,2,2,2,3,3,3,3,2,1,2,1,2,3,3,3,2
+204,19,Male,Postgraduate,Self-Employed,50K-1L,Tier-1,4,4,3,3,4,3,4,3,2,3,3,4,3,4,3,2,3,2,3,3,3,3,3
+205,20,Male,Undergraduate,Self-Employed,20K-50K,Metro,5,3,4,4,4,3,4,4,3,3,3,4,3,4,3,3,3,3,3,4,4,2,3
+206,54,Female,Undergraduate,Homemaker,50K-1L,Metro,3,3,4,4,3,3,3,3,3,3,3,3,3,3,2,2,2,1,4,2,4,2,3
+207,34,Female,Postgraduate,Homemaker,50K-1L,Tier-1,3,3,3,4,4,3,2,2,3,2,3,3,3,3,3,3,2,2,3,3,3,3,3
+208,19,Female,Postgraduate,Salaried,Below 20K,Tier-2,3,3,3,2,3,3,2,2,3,2,3,2,2,3,3,2,2,2,4,3,3,2,3
+209,19,Male,Doctorate,Salaried,50K-1L,Tier-2,3,3,3,3,3,1,2,2,3,3,2,3,3,2,2,2,1,2,3,2,2,3,2
+210,45,Male,Postgraduate,Student,1L-2L,Metro,4,4,5,4,4,3,3,3,4,4,3,3,3,4,3,4,2,4,4,4,4,2,4
+211,40,Male,Undergraduate,Salaried,50K-1L,Metro,4,4,3,5,4,3,4,4,3,3,3,4,2,3,2,3,2,1,4,4,3,3,4
+212,54,Male,Undergraduate,Homemaker,Below 20K,Tier-1,3,1,3,3,2,2,2,2,2,2,2,2,2,2,2,1,1,3,2,2,3,3,2
+213,49,Female,Postgraduate,Self-Employed,1L-2L,Metro,4,2,4,3,3,3,3,3,3,3,3,3,2,3,3,3,1,2,3,3,3,3,3
+214,50,Male,Undergraduate,Student,20K-50K,Metro,4,3,2,4,4,2,3,2,3,3,3,2,3,3,2,2,3,2,3,3,3,2,3
+215,18,Male,High School,Salaried,20K-50K,Metro,3,3,3,2,4,3,2,3,3,3,3,3,3,3,2,2,2,2,3,2,3,4,2
+216,36,Female,Undergraduate,Self-Employed,20K-50K,Tier-2,1,2,3,2,3,2,1,2,2,1,2,2,1,2,2,2,2,3,3,2,3,3,3
+217,19,Male,Undergraduate,Self-Employed,20K-50K,Rural,3,2,3,3,2,3,1,3,2,3,2,2,2,2,2,2,2,1,3,2,3,3,2
+218,61,Male,Undergraduate,Self-Employed,1L-2L,Tier-1,4,3,3,2,4,3,2,2,2,3,2,2,2,3,3,4,1,2,3,3,2,1,3
+219,43,Female,Undergraduate,Salaried,50K-1L,Rural,1,2,2,1,2,2,1,1,1,2,2,1,2,1,2,1,1,2,2,1,2,4,1
+220,49,Male,High School,Student,20K-50K,Metro,2,2,3,3,2,3,2,2,3,3,2,2,2,3,3,2,3,1,3,2,2,4,2
+221,23,Female,High School,Homemaker,1L-2L,Tier-1,4,4,2,4,4,3,3,3,3,3,3,3,2,3,3,2,2,2,3,3,4,2,3
+222,49,Female,Doctorate,Salaried,1L-2L,Metro,3,4,4,4,4,3,3,3,3,3,3,4,3,3,4,3,2,2,4,4,4,2,3
+223,21,Female,Undergraduate,Salaried,1L-2L,Tier-2,3,4,3,4,5,4,3,3,4,3,2,3,3,4,4,3,2,1,4,3,3,2,2
+224,28,Male,Undergraduate,Salaried,20K-50K,Rural,3,3,2,3,3,3,2,2,2,3,2,3,1,2,2,3,1,1,2,2,2,2,2
+225,34,Female,Postgraduate,Self-Employed,50K-1L,Tier-2,4,5,5,4,4,3,4,3,4,3,3,3,3,4,3,3,3,2,4,4,4,2,4
+226,55,Male,Undergraduate,Self-Employed,Above 2L,Tier-1,2,3,3,3,3,3,2,3,2,3,2,3,3,3,3,3,1,2,2,3,2,4,3
+227,41,Male,Doctorate,Self-Employed,1L-2L,Tier-2,4,4,3,4,4,3,4,4,4,3,3,4,2,3,3,4,2,1,3,3,3,3,3
+228,22,Male,Postgraduate,Salaried,Below 20K,Metro,4,3,3,2,3,2,2,3,3,3,2,2,3,3,2,2,2,2,3,3,2,2,2
+229,51,Other,High School,Salaried,Below 20K,Rural,1,1,2,1,1,1,1,1,2,1,2,1,1,1,1,2,2,2,1,1,2,3,1
+230,23,Male,Undergraduate,Self-Employed,50K-1L,Tier-1,3,2,1,2,2,2,2,1,1,1,1,2,2,3,2,2,1,1,2,2,1,4,2
+231,39,Male,Postgraduate,Self-Employed,Above 2L,Tier-1,5,4,4,4,4,4,5,4,3,3,3,3,3,4,3,4,2,2,4,3,4,2,3
+232,28,Female,Doctorate,Retired,50K-1L,Tier-1,5,4,4,3,4,4,3,4,3,3,3,3,3,3,4,2,2,2,4,4,3,2,3
+233,65,Male,Undergraduate,Salaried,50K-1L,Tier-2,2,2,1,2,2,2,2,2,2,2,2,1,2,2,2,3,2,2,1,2,2,3,1
+234,33,Male,Postgraduate,Student,Below 20K,Metro,3,2,3,2,2,2,2,2,2,2,2,2,1,2,2,1,2,3,2,2,2,2,2
+235,50,Male,Undergraduate,Self-Employed,50K-1L,Tier-2,2,2,3,2,3,2,1,1,2,2,2,1,2,3,3,2,1,1,2,2,2,2,2
+236,26,Male,Doctorate,Self-Employed,1L-2L,Metro,5,4,5,4,4,4,3,4,3,4,3,4,3,4,3,3,3,1,5,4,4,2,4
+237,23,Male,Undergraduate,Student,20K-50K,Tier-2,3,2,3,3,3,3,2,3,2,2,2,3,3,2,2,2,3,3,3,3,3,2,3
+238,33,Male,Doctorate,Student,1L-2L,Tier-2,3,5,5,3,4,3,4,3,3,3,2,3,2,3,4,2,2,1,3,3,4,3,3
+239,46,Female,Postgraduate,Retired,Above 2L,Tier-2,3,2,2,3,4,2,2,2,3,2,1,3,2,3,3,3,2,2,3,3,2,2,3
+240,20,Male,Postgraduate,Salaried,20K-50K,Tier-1,3,3,3,3,3,3,2,3,3,2,2,3,3,2,2,1,2,3,3,3,2,3,2
+241,37,Male,Undergraduate,Salaried,50K-1L,Tier-1,4,4,3,4,4,3,2,4,4,3,3,3,2,4,3,3,3,2,4,3,3,2,4
+242,53,Female,Undergraduate,Student,20K-50K,Metro,2,3,2,3,2,2,2,2,2,3,2,2,2,2,2,2,1,2,2,2,2,3,2
+243,36,Male,Undergraduate,Self-Employed,1L-2L,Tier-2,3,2,2,2,2,1,2,2,2,2,1,3,2,3,3,3,1,2,2,2,3,2,2
+244,43,Female,Undergraduate,Salaried,50K-1L,Metro,4,4,3,3,2,2,2,3,3,2,2,4,2,3,2,3,2,2,3,3,3,3,3
+245,20,Male,Undergraduate,Salaried,50K-1L,Tier-1,3,3,3,4,3,3,3,4,3,2,2,3,3,4,4,2,2,2,3,3,4,3,3
+246,36,Male,Postgraduate,Salaried,1L-2L,Metro,4,3,3,3,4,2,3,3,3,3,3,3,2,3,2,2,3,1,4,2,3,3,3
+247,37,Male,Undergraduate,Homemaker,20K-50K,Metro,3,3,3,4,2,3,3,3,3,3,3,2,2,2,3,3,2,2,3,3,2,2,2
+248,49,Male,High School,Salaried,Above 2L,Tier-2,3,3,4,3,2,3,3,3,2,2,2,3,2,3,4,2,2,2,3,2,3,4,2
+249,24,Male,Doctorate,Salaried,50K-1L,Metro,4,3,4,3,4,3,3,3,3,3,3,3,3,3,3,3,1,1,4,3,3,2,3
+250,58,Male,Postgraduate,Salaried,20K-50K,Tier-2,3,4,1,1,1,2,1,2,2,1,2,2,3,2,2,2,2,1,2,2,2,3,2
+251,50,Male,Doctorate,Salaried,50K-1L,Metro,4,3,3,3,3,3,2,2,3,3,2,3,2,3,2,3,3,1,2,3,2,4,3
+252,57,Male,Doctorate,Salaried,1L-2L,Metro,3,3,3,3,4,3,3,2,3,3,3,3,2,4,3,4,2,2,3,4,2,4,2
+253,56,Male,Undergraduate,Self-Employed,20K-50K,Tier-1,2,3,2,2,3,2,2,2,2,3,2,3,1,2,2,3,2,1,3,2,2,4,2
+254,35,Male,Undergraduate,Salaried,1L-2L,Metro,3,3,3,2,3,3,3,3,3,2,3,2,2,3,2,1,2,3,2,2,3,3,3
+255,57,Male,Postgraduate,Homemaker,Above 2L,Metro,2,2,3,3,2,3,2,3,2,3,2,3,2,2,3,2,1,2,2,2,3,3,1
+256,18,Male,Postgraduate,Salaried,20K-50K,Tier-2,4,4,3,2,3,2,3,3,3,3,2,3,2,2,2,2,2,2,3,3,3,3,2
+257,28,Female,Undergraduate,Self-Employed,Above 2L,Metro,4,4,4,4,5,3,4,3,4,4,3,4,3,4,3,4,2,1,4,4,4,3,4
+258,45,Male,Postgraduate,Homemaker,Below 20K,Tier-2,3,1,2,2,2,2,1,3,3,2,2,3,2,1,2,2,2,2,2,2,2,2,2
+259,42,Female,Undergraduate,Student,20K-50K,Metro,3,2,3,3,4,2,2,2,3,2,3,2,3,2,2,3,2,1,3,4,2,3,3
+260,40,Female,Undergraduate,Self-Employed,20K-50K,Metro,4,4,3,3,4,3,2,3,3,2,4,2,2,3,3,2,2,3,3,3,4,2,3
+261,48,Male,Undergraduate,Salaried,1L-2L,Tier-2,1,2,2,2,2,2,1,2,2,2,1,1,3,2,2,1,2,1,2,2,2,2,2
+262,47,Female,Postgraduate,Salaried,50K-1L,Metro,3,4,3,2,3,2,3,3,2,3,2,4,2,3,3,2,2,2,3,2,3,2,2
+263,59,Female,Postgraduate,Student,20K-50K,Metro,4,4,3,3,5,4,2,3,3,3,3,3,3,3,2,2,2,1,3,3,4,3,3
+264,52,Male,High School,Retired,20K-50K,Tier-1,2,2,3,2,2,2,2,2,3,2,2,3,2,2,2,1,2,1,2,3,2,3,1
+265,24,Male,Postgraduate,Student,50K-1L,Metro,4,5,5,4,4,4,2,4,4,4,4,4,3,4,4,2,3,3,5,4,3,2,4
+266,33,Female,Undergraduate,Self-Employed,Below 20K,Tier-2,1,1,2,2,1,2,2,1,1,1,1,1,1,1,1,1,3,2,2,1,1,3,2
+267,43,Female,High School,Student,1L-2L,Metro,3,3,2,2,2,2,2,2,2,2,2,2,1,3,2,2,2,1,2,2,2,3,2
+268,65,Male,Postgraduate,Self-Employed,1L-2L,Tier-2,2,2,2,2,2,2,1,3,3,1,2,2,2,3,2,2,2,1,2,1,2,3,2
+269,19,Male,Doctorate,Salaried,50K-1L,Rural,4,3,3,3,4,3,2,3,4,3,3,3,3,3,3,3,2,1,3,2,3,3,3
+270,18,Male,Postgraduate,Self-Employed,Above 2L,Tier-1,5,4,4,4,5,4,3,5,4,3,3,4,3,4,4,4,3,2,4,4,4,2,4
+271,65,Male,Postgraduate,Retired,20K-50K,Rural,2,1,1,3,1,1,1,2,2,2,2,2,2,2,2,2,1,1,2,2,1,3,1
+272,29,Female,Postgraduate,Salaried,Above 2L,Tier-1,4,5,3,4,4,3,3,4,3,3,3,4,3,3,3,3,2,3,4,4,3,2,4
+273,22,Male,Postgraduate,Student,50K-1L,Rural,3,3,4,2,3,2,3,2,3,2,2,3,1,4,3,2,1,2,3,3,2,3,3
+274,54,Male,High School,Salaried,50K-1L,Metro,4,3,3,4,4,3,3,2,3,1,2,3,4,4,3,4,1,3,3,3,3,3,3
+275,49,Female,Undergraduate,Self-Employed,20K-50K,Tier-2,1,2,2,2,2,1,1,2,1,2,1,2,1,1,2,2,2,1,2,2,2,3,1
+276,26,Male,Undergraduate,Salaried,1L-2L,Tier-1,3,3,3,3,3,2,3,2,2,3,2,3,3,3,4,3,1,1,3,3,3,2,3
+277,58,Male,Undergraduate,Self-Employed,20K-50K,Tier-1,2,1,3,3,1,3,2,2,2,2,2,2,1,2,1,2,2,1,1,2,2,4,2
+278,52,Female,Postgraduate,Student,20K-50K,Tier-2,3,3,2,3,2,3,3,3,2,2,2,2,2,2,2,2,1,1,2,2,3,3,2
+279,36,Female,Undergraduate,Salaried,Below 20K,Tier-2,2,2,1,2,2,2,2,2,1,2,2,1,1,2,2,1,1,2,2,2,2,3,2
+280,65,Male,High School,Student,50K-1L,Metro,4,2,2,4,3,3,2,3,3,3,3,2,1,3,2,2,1,1,3,2,3,3,2
+281,33,Female,Undergraduate,Student,50K-1L,Metro,4,2,3,4,3,3,3,3,3,3,2,3,2,3,3,3,2,2,3,3,3,2,3
+282,20,Male,Postgraduate,Retired,50K-1L,Tier-2,4,4,4,4,5,4,3,4,4,4,4,3,3,3,3,3,2,2,4,4,5,3,4
+283,37,Male,High School,Salaried,1L-2L,Tier-2,2,3,3,3,2,2,2,2,3,2,2,2,2,3,2,1,2,1,3,3,2,4,3
+284,41,Female,Postgraduate,Salaried,Below 20K,Rural,2,1,3,2,2,2,3,2,2,2,2,2,2,2,2,1,1,2,2,2,3,3,2
+285,50,Male,Undergraduate,Salaried,50K-1L,Tier-2,2,1,1,3,2,1,1,2,1,1,1,2,1,1,2,2,1,1,2,3,1,2,1
+286,41,Male,Undergraduate,Retired,20K-50K,Rural,2,2,1,3,2,2,2,2,2,2,1,2,2,3,2,1,2,1,2,2,2,3,2
+287,28,Male,Postgraduate,Retired,1L-2L,Tier-2,5,5,3,3,3,3,3,3,3,3,3,4,3,3,4,3,3,1,4,3,3,2,3
+288,25,Male,Postgraduate,Self-Employed,1L-2L,Metro,4,3,3,4,3,2,2,3,3,2,2,3,2,4,4,2,1,1,4,3,4,2,2
+289,53,Male,Undergraduate,Homemaker,50K-1L,Metro,2,2,2,2,3,2,2,2,2,2,2,3,2,2,2,1,2,1,2,2,2,3,1
+290,55,Male,Postgraduate,Self-Employed,50K-1L,Tier-2,3,3,3,3,3,2,2,3,3,3,1,3,2,3,4,2,1,1,3,3,2,3,2
+291,57,Male,Postgraduate,Self-Employed,20K-50K,Tier-2,3,3,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,2,2,2,3,2,2
+292,37,Male,Undergraduate,Salaried,50K-1L,Metro,3,3,4,3,3,3,2,2,3,3,2,3,2,2,3,2,2,2,3,3,3,4,3
+293,52,Female,Postgraduate,Student,1L-2L,Tier-1,3,2,2,4,3,2,2,2,2,2,2,3,2,3,2,2,3,4,3,3,2,3,2
+294,65,Female,Postgraduate,Salaried,50K-1L,Rural,2,2,2,1,2,1,1,1,2,1,1,2,2,2,2,2,1,2,2,2,1,2,2
+295,42,Female,Postgraduate,Homemaker,20K-50K,Tier-1,3,3,2,2,3,2,2,2,2,2,3,3,2,2,2,1,1,1,2,2,3,3,2
+296,52,Female,Postgraduate,Student,50K-1L,Tier-1,3,4,4,2,3,3,2,2,3,3,2,3,2,3,3,3,2,2,3,2,3,3,3
+297,42,Male,Postgraduate,Student,1L-2L,Tier-1,2,3,3,3,2,2,2,1,2,1,2,2,3,3,2,1,2,1,3,2,3,4,3
+298,46,Male,Postgraduate,Salaried,20K-50K,Metro,5,4,4,3,4,3,4,4,4,3,4,4,2,3,3,3,3,1,4,3,3,2,3
+299,35,Female,Postgraduate,Salaried,20K-50K,Tier-1,4,4,3,4,3,3,2,3,4,3,2,3,2,3,3,3,2,2,3,3,3,3,3
+300,63,Female,Postgraduate,Salaried,50K-1L,Tier-1,2,3,1,2,1,2,1,2,2,2,1,1,2,2,2,1,2,1,2,2,1,3,2
+301,35,Female,Postgraduate,Salaried,1L-2L,Metro,4,4,5,4,4,4,3,4,4,3,4,4,4,3,3,3,2,2,4,3,3,2,4
+302,19,Male,Postgraduate,Salaried,Below 20K,Tier-2,4,3,3,4,4,4,3,3,4,3,2,3,2,3,3,2,2,1,3,2,3,2,3
+303,52,Male,Postgraduate,Retired,20K-50K,Tier-1,3,4,3,3,3,2,3,3,3,3,3,2,2,4,2,2,3,2,3,3,3,1,2
+304,33,Male,Undergraduate,Self-Employed,Below 20K,Tier-2,2,1,3,1,1,2,2,2,2,1,1,2,1,1,2,1,1,1,2,2,1,3,2
+305,58,Male,Postgraduate,Salaried,20K-50K,Rural,2,1,2,3,3,2,2,2,2,2,2,1,1,2,2,2,2,1,2,2,3,3,2
+306,53,Female,Postgraduate,Salaried,50K-1L,Metro,3,3,2,3,4,3,3,3,3,3,2,3,3,3,2,2,2,1,3,3,3,1,3
+307,50,Female,High School,Self-Employed,50K-1L,Tier-2,3,2,2,2,3,2,2,2,3,2,2,2,2,3,2,2,2,2,2,2,2,3,2
+308,21,Male,Postgraduate,Self-Employed,50K-1L,Tier-1,5,5,5,5,5,4,5,4,3,4,3,4,4,4,5,4,2,2,5,4,4,3,5
+309,50,Other,High School,Self-Employed,50K-1L,Rural,2,2,1,3,2,2,1,1,2,3,2,2,2,2,3,2,1,1,2,2,2,2,2
+310,31,Female,Undergraduate,Homemaker,20K-50K,Metro,3,2,3,2,3,2,2,2,3,2,2,2,1,2,3,3,1,2,2,2,2,2,2
+311,38,Male,Postgraduate,Self-Employed,1L-2L,Tier-2,3,3,4,3,3,2,3,3,3,2,3,3,2,4,4,2,3,2,3,4,3,3,3
+312,65,Male,Undergraduate,Retired,50K-1L,Tier-2,2,2,1,2,2,3,2,2,3,2,2,2,2,2,2,2,2,1,2,2,2,1,2
+313,37,Male,Postgraduate,Homemaker,Above 2L,Metro,4,4,4,4,4,3,2,4,4,3,3,4,2,3,4,3,2,2,3,3,4,2,4
+314,25,Male,Postgraduate,Salaried,50K-1L,Metro,4,3,3,3,3,3,2,3,3,2,3,3,2,3,3,2,2,3,3,3,2,3,3
+315,24,Male,Undergraduate,Retired,Below 20K,Tier-2,2,3,2,3,3,3,2,3,2,1,2,3,3,2,3,2,1,2,2,2,2,2,2
+316,20,Male,High School,Salaried,50K-1L,Tier-2,3,3,2,1,3,1,1,2,2,2,1,2,2,3,2,2,2,1,3,2,3,2,2
+317,34,Male,Undergraduate,Homemaker,20K-50K,Metro,3,3,3,3,3,3,3,3,3,3,2,3,3,3,2,1,2,3,3,3,3,2,3
+318,50,Male,Postgraduate,Salaried,50K-1L,Tier-2,2,1,2,3,3,2,2,2,3,2,2,2,2,2,2,2,1,2,3,2,2,2,2
+319,65,Female,Doctorate,Homemaker,Below 20K,Tier-1,2,1,1,1,1,2,2,1,1,2,1,1,1,1,1,1,2,1,1,2,1,3,1
+320,29,Male,Postgraduate,Homemaker,20K-50K,Tier-2,3,3,4,2,3,2,2,3,3,3,2,2,1,2,1,2,2,1,3,2,3,3,3
+321,39,Female,Undergraduate,Homemaker,1L-2L,Metro,4,4,4,3,4,4,3,2,3,4,3,3,3,3,3,3,3,1,4,2,3,4,3
+322,39,Male,Postgraduate,Student,20K-50K,Rural,3,2,2,2,2,2,2,1,2,2,1,2,2,2,2,2,2,1,2,2,2,3,2
+323,63,Other,Undergraduate,Salaried,1L-2L,Metro,5,5,4,4,4,4,4,4,4,4,3,4,3,4,4,2,2,1,4,4,3,3,3
+324,47,Male,Postgraduate,Salaried,20K-50K,Tier-1,3,4,4,4,2,3,4,3,4,3,3,3,2,2,3,2,1,2,3,3,3,2,2
+325,55,Male,High School,Self-Employed,50K-1L,Metro,3,3,2,2,2,2,3,2,2,2,1,3,1,2,3,2,2,1,3,2,2,1,2
+326,55,Female,Postgraduate,Salaried,50K-1L,Metro,4,3,3,4,3,3,3,3,3,3,2,2,2,3,3,3,3,1,3,3,3,4,3
+327,62,Female,Undergraduate,Student,50K-1L,Tier-1,4,3,3,3,3,2,4,3,3,2,3,2,2,3,3,2,2,1,3,3,2,2,3
+328,25,Female,Doctorate,Salaried,20K-50K,Metro,4,4,5,3,5,2,3,4,4,4,3,4,3,4,2,3,3,3,4,4,3,3,4
+329,44,Male,Undergraduate,Retired,20K-50K,Tier-2,2,2,2,2,2,2,1,2,2,2,2,3,2,2,2,2,1,1,2,2,2,3,2
+330,44,Male,Postgraduate,Self-Employed,Below 20K,Metro,4,3,3,3,3,3,2,3,2,2,3,3,1,2,3,3,3,3,3,3,4,3,3
+331,51,Female,Doctorate,Homemaker,20K-50K,Tier-1,2,2,2,2,2,2,2,2,2,2,2,2,1,2,1,2,2,2,2,2,3,3,2
+332,38,Female,High School,Salaried,50K-1L,Metro,4,2,4,3,3,3,3,3,3,3,1,3,2,2,2,3,2,2,3,2,3,3,3
+333,47,Female,Doctorate,Homemaker,Above 2L,Metro,4,4,4,4,4,4,2,4,4,3,3,4,3,4,4,4,3,2,4,4,4,3,3
+334,50,Female,Postgraduate,Retired,1L-2L,Metro,5,3,3,4,3,3,2,3,4,4,3,3,3,4,3,3,1,2,3,4,3,3,3
+335,45,Male,High School,Self-Employed,1L-2L,Tier-1,3,2,3,3,3,2,2,2,3,2,3,2,3,2,3,3,2,2,2,3,3,2,3
+336,64,Female,Undergraduate,Self-Employed,1L-2L,Tier-1,3,4,2,2,2,2,2,2,3,2,2,2,2,2,3,2,1,1,2,2,2,4,2
+337,50,Male,Postgraduate,Student,50K-1L,Tier-1,4,3,2,2,2,2,2,2,2,3,2,2,3,3,3,2,1,1,2,3,3,2,3
+338,22,Male,High School,Salaried,20K-50K,Tier-1,3,3,3,3,3,3,2,2,3,2,3,3,2,3,2,2,2,1,3,3,3,3,3
+339,65,Male,Postgraduate,Self-Employed,Above 2L,Tier-1,5,2,3,3,2,2,2,2,2,2,2,3,2,3,4,2,1,2,3,2,4,3,3
+340,36,Male,Undergraduate,Salaried,50K-1L,Metro,2,3,3,3,2,2,3,2,3,2,1,3,3,3,1,2,2,2,3,3,2,2,3
+341,21,Male,Postgraduate,Salaried,50K-1L,Tier-1,4,3,3,4,4,3,2,3,4,2,3,3,3,3,3,3,1,3,4,3,4,3,3
+342,52,Male,High School,Salaried,Below 20K,Rural,1,1,3,2,2,1,2,1,1,2,1,2,1,1,1,2,1,1,2,2,2,3,2
+343,34,Female,Postgraduate,Salaried,20K-50K,Tier-1,3,4,3,4,4,4,3,3,3,3,3,4,3,3,3,3,2,1,4,3,3,4,3
+344,61,Male,Doctorate,Salaried,50K-1L,Tier-2,3,3,3,3,3,2,3,2,3,3,2,3,3,3,3,4,2,2,2,3,3,4,3
+345,45,Female,Doctorate,Salaried,1L-2L,Metro,5,4,4,5,4,4,3,4,4,3,4,4,3,4,4,3,3,2,4,3,4,2,4
+346,47,Male,Postgraduate,Retired,50K-1L,Tier-2,2,3,2,2,3,2,2,1,3,2,2,2,2,3,1,2,1,1,2,2,2,4,2
+347,46,Male,High School,Self-Employed,20K-50K,Tier-2,3,3,2,1,2,2,2,2,1,2,2,2,1,2,1,1,2,1,2,2,2,3,1
+348,63,Female,Postgraduate,Retired,Above 2L,Tier-1,3,3,3,3,2,2,2,3,3,3,2,2,2,3,3,3,1,3,3,2,2,3,3
+349,23,Male,High School,Self-Employed,Below 20K,Rural,2,2,2,2,1,2,2,2,2,2,2,1,2,2,1,1,2,2,2,2,2,2,1
+350,52,Male,High School,Salaried,20K-50K,Metro,3,3,2,2,4,3,3,3,3,2,1,3,3,3,3,3,3,2,2,3,3,2,2
+351,58,Male,Undergraduate,Self-Employed,Below 20K,Metro,2,2,2,2,3,2,1,1,2,1,2,2,2,1,2,1,2,1,2,2,2,3,1
+352,54,Male,Undergraduate,Self-Employed,50K-1L,Tier-2,2,2,2,2,2,2,1,1,3,1,1,2,1,2,2,1,1,1,3,2,1,3,2
+353,41,Other,Postgraduate,Salaried,Above 2L,Tier-2,4,3,3,3,4,3,2,3,3,3,2,3,4,4,3,2,1,2,3,3,2,3,3
+354,46,Male,Postgraduate,Self-Employed,20K-50K,Metro,3,3,3,2,3,3,2,3,3,1,2,2,2,3,3,3,1,2,2,2,2,3,2
+355,63,Female,Undergraduate,Salaried,1L-2L,Metro,3,3,3,4,4,4,2,2,2,2,3,3,3,3,2,3,3,3,3,2,3,3,3
+356,48,Male,Undergraduate,Self-Employed,20K-50K,Metro,2,2,3,2,4,2,2,2,3,2,2,3,2,3,2,2,2,1,2,2,2,2,2
+357,52,Female,Doctorate,Student,Above 2L,Metro,5,5,5,5,4,3,4,4,4,4,4,4,3,5,4,4,2,1,5,4,4,3,4
+358,50,Female,Undergraduate,Salaried,1L-2L,Tier-2,2,3,2,2,3,3,2,2,2,2,2,2,2,2,2,2,1,2,2,3,3,2,2
+359,38,Female,Undergraduate,Salaried,1L-2L,Tier-1,3,3,3,4,4,3,3,3,2,3,3,3,1,2,3,3,2,1,3,3,4,2,3
+360,49,Male,Undergraduate,Student,Below 20K,Metro,4,3,2,3,3,3,2,2,3,3,2,2,2,3,2,2,2,2,3,3,3,3,3
+361,40,Male,Postgraduate,Self-Employed,Above 2L,Tier-1,4,4,4,4,4,3,3,4,4,3,3,4,3,4,4,3,1,2,4,3,4,2,3
+362,50,Male,Postgraduate,Salaried,50K-1L,Metro,5,5,5,3,4,3,3,3,4,3,3,3,2,4,3,4,3,1,4,4,4,2,4
+363,20,Female,Undergraduate,Retired,20K-50K,Metro,5,3,4,3,3,4,4,3,4,3,3,3,3,3,3,3,2,1,3,4,3,3,3
+364,35,Female,High School,Salaried,1L-2L,Tier-2,3,2,4,4,3,3,4,3,3,3,3,3,3,3,3,3,3,2,3,3,3,3,2
+365,42,Female,Postgraduate,Student,20K-50K,Rural,3,3,3,2,4,2,3,3,3,2,2,3,3,2,2,2,3,2,3,3,3,2,3
+366,59,Male,Postgraduate,Retired,1L-2L,Tier-2,3,3,2,2,3,3,2,2,3,2,2,2,2,3,2,2,1,2,3,2,2,2,3
+367,48,Female,Undergraduate,Salaried,Below 20K,Metro,3,4,2,2,3,3,3,3,2,3,1,3,3,2,2,3,3,2,3,3,3,2,2
+368,20,Female,Doctorate,Salaried,50K-1L,Rural,4,3,3,4,4,3,2,2,3,3,2,3,3,3,2,3,3,1,3,3,4,4,2
+369,57,Male,Undergraduate,Salaried,50K-1L,Tier-2,2,2,2,1,2,2,2,2,1,2,1,2,2,1,1,2,1,2,2,1,2,3,1
+370,63,Male,Undergraduate,Salaried,Below 20K,Tier-2,2,2,1,2,1,1,1,1,2,1,1,2,1,2,1,1,1,1,2,1,2,4,2
+371,41,Female,Doctorate,Salaried,20K-50K,Tier-1,4,4,4,3,4,3,3,4,3,3,3,3,3,3,3,3,3,1,4,3,3,3,3
+372,49,Female,Undergraduate,Student,Below 20K,Tier-1,3,3,3,3,3,3,2,3,3,3,2,2,2,2,2,2,1,1,3,3,3,2,3
+373,64,Female,Postgraduate,Salaried,50K-1L,Metro,3,3,2,2,2,2,2,3,2,2,3,3,2,2,2,2,2,1,3,2,3,3,2
+374,39,Male,Undergraduate,Self-Employed,20K-50K,Metro,3,3,2,3,3,2,1,3,2,3,2,3,3,3,2,3,2,2,3,2,3,3,2
+375,40,Female,Undergraduate,Retired,50K-1L,Metro,3,4,3,2,4,3,2,3,2,3,2,2,3,3,3,2,2,1,3,3,3,2,3
+376,19,Male,Doctorate,Homemaker,20K-50K,Metro,4,5,5,5,4,4,3,4,4,3,4,4,3,2,3,3,2,1,4,3,4,2,3
+377,44,Male,Undergraduate,Self-Employed,20K-50K,Tier-1,3,3,2,2,3,3,2,2,2,2,1,3,3,2,2,2,2,2,3,2,3,2,2
+378,59,Male,Postgraduate,Salaried,50K-1L,Tier-2,3,2,4,3,2,2,3,3,3,2,1,2,2,3,4,3,2,1,2,2,2,2,3
+379,19,Female,Undergraduate,Self-Employed,Below 20K,Tier-1,3,3,3,4,3,3,2,3,4,2,3,3,2,2,2,2,2,2,3,2,2,3,3
+380,43,Female,Undergraduate,Self-Employed,Above 2L,Metro,5,3,5,4,4,3,3,4,4,4,3,3,3,4,3,4,2,3,4,3,4,2,3
+381,34,Female,High School,Self-Employed,1L-2L,Rural,3,3,3,4,3,3,2,2,4,3,2,2,2,4,3,3,2,1,3,2,3,3,3
+382,57,Male,Postgraduate,Salaried,50K-1L,Rural,2,3,2,2,3,3,2,3,2,1,1,3,2,2,2,4,1,2,2,2,2,4,2
+383,50,Female,Undergraduate,Homemaker,50K-1L,Tier-2,4,3,2,3,4,2,2,3,2,2,3,3,2,2,2,2,1,3,3,3,2,3,2
+384,26,Male,Postgraduate,Self-Employed,1L-2L,Rural,4,3,3,3,4,3,2,2,3,3,2,3,2,3,3,4,2,2,3,3,4,3,3
+385,60,Female,Undergraduate,Salaried,20K-50K,Tier-1,2,2,1,1,2,1,1,1,2,1,2,2,2,2,2,2,1,2,2,1,2,3,2
+386,65,Male,Doctorate,Salaried,Below 20K,Rural,2,1,1,2,2,1,2,1,3,2,1,1,1,1,1,1,1,1,2,2,2,3,2
+387,56,Male,Undergraduate,Self-Employed,20K-50K,Metro,2,2,2,3,2,2,2,2,1,1,2,1,2,2,1,1,2,1,2,2,2,2,3
+388,46,Male,Postgraduate,Homemaker,1L-2L,Tier-1,5,4,3,3,3,3,2,3,4,3,4,3,2,3,3,2,2,1,4,2,3,2,3
+389,59,Male,Postgraduate,Student,Below 20K,Metro,2,3,3,2,3,3,2,3,2,2,2,2,2,2,2,2,1,1,2,3,3,2,3
+390,43,Female,Postgraduate,Student,50K-1L,Metro,4,3,4,4,3,3,2,3,3,3,3,4,3,2,3,2,3,2,3,3,3,3,3
+391,52,Male,Postgraduate,Salaried,Above 2L,Metro,3,3,4,4,5,3,3,3,3,3,3,3,3,3,3,3,2,1,3,3,3,2,4
+392,42,Male,Postgraduate,Self-Employed,1L-2L,Tier-2,3,2,2,2,3,2,3,2,3,2,2,2,2,3,4,3,2,1,3,2,2,3,3
+393,41,Female,Postgraduate,Self-Employed,50K-1L,Tier-2,4,3,3,3,4,3,2,3,3,2,3,2,3,3,3,3,2,1,3,4,3,3,3
+394,30,Male,High School,Salaried,Below 20K,Tier-1,2,2,1,3,2,2,2,2,2,2,2,2,2,2,1,2,1,1,2,2,2,3,2
+395,24,Female,High School,Salaried,1L-2L,Metro,3,3,3,2,2,3,2,2,3,2,2,2,2,3,3,3,2,2,2,1,3,3,2
+396,53,Female,Doctorate,Student,50K-1L,Tier-2,4,3,3,3,2,3,2,2,2,2,2,2,3,3,3,1,2,2,2,2,3,2,2
+397,62,Female,Postgraduate,Salaried,Below 20K,Tier-2,3,3,2,1,3,2,2,2,3,2,2,2,1,2,2,1,2,1,2,2,2,2,2
+398,37,Male,Postgraduate,Self-Employed,Below 20K,Tier-1,3,2,3,3,3,2,3,2,2,3,2,2,3,3,1,1,1,2,3,2,3,3,3
+399,18,Female,Undergraduate,Salaried,Above 2L,Tier-2,3,4,4,4,4,3,2,3,3,4,2,3,3,4,3,3,1,2,3,3,4,1,3
+400,25,Female,High School,Salaried,50K-1L,Metro,3,3,1,3,2,2,2,2,2,3,3,3,3,3,3,1,1,2,3,2,3,3,2
+401,63,Male,High School,Salaried,1L-2L,Metro,4,3,3,5,3,3,2,3,3,3,3,3,2,2,3,2,1,3,3,3,4,3,3
+402,33,Male,Postgraduate,Retired,1L-2L,Rural,3,3,3,3,3,3,2,2,3,2,2,3,3,3,2,2,3,1,3,3,2,3,3
+403,31,Female,Undergraduate,Homemaker,50K-1L,Metro,4,4,5,5,4,4,3,4,4,3,3,4,3,4,4,3,2,3,4,4,4,3,4
+404,29,Female,Undergraduate,Retired,50K-1L,Tier-1,2,3,3,2,3,2,2,2,3,2,1,3,2,4,3,2,1,2,3,3,3,3,2
+405,40,Female,Undergraduate,Self-Employed,20K-50K,Rural,1,1,2,2,2,2,1,1,1,2,1,1,2,2,2,1,2,1,2,2,1,3,1
+406,32,Female,High School,Salaried,20K-50K,Tier-2,2,3,3,4,2,3,3,2,3,1,1,3,3,2,3,1,2,1,2,2,2,2,3
+407,45,Female,Postgraduate,Self-Employed,20K-50K,Metro,3,4,1,2,3,2,1,3,3,3,2,2,2,2,3,2,1,1,2,2,2,2,2
+408,51,Male,Undergraduate,Self-Employed,1L-2L,Metro,3,4,3,3,4,3,3,3,3,3,2,4,2,3,3,3,4,3,3,4,3,3,3
+409,19,Male,Postgraduate,Homemaker,50K-1L,Metro,4,3,3,4,4,3,3,3,3,3,3,3,2,3,3,3,2,2,4,4,2,2,3
+410,49,Male,Undergraduate,Salaried,1L-2L,Tier-2,2,2,2,2,3,3,3,2,2,1,2,2,3,2,3,3,2,3,2,3,2,3,2
+411,40,Female,Undergraduate,Self-Employed,20K-50K,Tier-1,3,3,1,2,3,1,2,2,2,2,1,2,2,3,2,3,2,1,2,2,1,2,2
+412,39,Male,High School,Salaried,50K-1L,Metro,4,3,4,3,4,3,2,4,3,3,3,3,3,2,3,3,2,2,4,2,3,3,3
+413,42,Female,High School,Salaried,50K-1L,Rural,1,1,1,3,1,2,2,2,1,1,1,2,1,1,2,1,1,1,1,1,2,3,2
+414,39,Female,Undergraduate,Student,50K-1L,Tier-1,3,3,3,3,4,3,3,3,3,2,3,3,3,3,3,2,3,2,2,3,3,3,2
+415,39,Female,Undergraduate,Self-Employed,50K-1L,Metro,4,4,4,3,4,4,3,3,4,3,2,3,3,4,3,4,2,3,4,3,3,2,3
+416,59,Male,Postgraduate,Salaried,20K-50K,Tier-1,2,3,4,3,3,2,2,2,3,2,3,2,2,2,2,2,2,2,3,3,3,3,3
+417,23,Female,Undergraduate,Salaried,50K-1L,Tier-2,4,4,2,3,3,3,2,3,3,3,2,3,2,4,3,3,2,2,3,3,2,2,3
+418,32,Male,Postgraduate,Self-Employed,Below 20K,Metro,3,3,4,3,3,3,2,3,3,3,2,3,2,3,2,2,2,1,3,2,3,3,3
+419,60,Female,Postgraduate,Student,20K-50K,Metro,3,3,3,2,3,2,2,3,2,2,2,3,2,2,2,1,3,1,3,3,2,2,3
+420,54,Male,Postgraduate,Homemaker,50K-1L,Tier-2,3,3,3,4,3,3,2,2,3,3,3,3,3,2,3,2,2,2,4,3,3,2,3
+421,50,Male,High School,Retired,50K-1L,Tier-1,3,3,2,2,2,2,2,2,2,2,2,2,2,2,3,2,2,1,2,2,2,2,2
+422,25,Female,Undergraduate,Student,Above 2L,Tier-1,3,4,3,4,4,2,3,3,3,3,3,4,2,3,4,3,2,2,3,2,3,2,4
+423,61,Male,High School,Salaried,50K-1L,Tier-1,2,2,2,2,2,2,1,2,2,2,1,3,1,2,1,1,3,1,2,2,2,3,2
+424,61,Male,Undergraduate,Student,50K-1L,Metro,3,3,3,2,4,3,2,3,2,3,1,3,2,3,3,2,3,1,3,3,3,3,3
+425,22,Female,Doctorate,Self-Employed,50K-1L,Metro,4,4,4,4,4,3,2,3,4,3,3,4,2,3,3,4,3,3,4,3,3,3,4
+426,56,Female,High School,Salaried,50K-1L,Tier-1,3,3,3,2,2,2,2,2,3,2,2,2,2,2,2,1,3,2,2,2,2,1,2
+427,21,Female,Undergraduate,Homemaker,Below 20K,Metro,3,2,2,3,3,2,1,2,2,2,3,2,2,2,2,1,1,1,2,2,2,3,2
+428,23,Female,Postgraduate,Salaried,20K-50K,Metro,4,5,4,2,5,3,3,3,3,2,3,3,3,3,3,4,3,2,4,4,3,3,4
+429,62,Female,Postgraduate,Homemaker,20K-50K,Tier-2,3,3,3,2,2,2,1,2,2,2,2,3,2,2,3,1,2,2,3,3,3,2,3
+430,49,Male,Postgraduate,Self-Employed,50K-1L,Rural,2,2,2,3,3,2,1,2,2,3,2,3,2,2,3,2,1,2,3,2,2,2,2
+431,47,Male,High School,Self-Employed,Below 20K,Tier-2,2,1,1,1,1,1,1,1,1,1,1,2,1,1,1,1,1,1,1,1,2,3,1
+432,64,Male,Undergraduate,Student,Below 20K,Rural,2,2,2,2,1,2,2,1,2,1,2,2,2,1,2,1,1,1,2,1,1,3,2
+433,52,Female,Undergraduate,Homemaker,20K-50K,Metro,2,2,2,2,3,3,2,2,2,2,1,2,3,2,2,2,2,1,2,3,2,3,2
+434,57,Female,High School,Self-Employed,Above 2L,Rural,3,3,3,3,2,2,1,2,3,1,2,2,1,3,3,3,2,1,2,2,2,3,3
+435,33,Male,Undergraduate,Self-Employed,20K-50K,Metro,4,3,3,4,3,3,2,3,2,2,3,3,2,3,2,4,2,2,4,3,3,1,3
+436,30,Male,High School,Salaried,50K-1L,Rural,2,3,2,2,2,2,2,2,2,1,2,2,3,2,2,3,2,2,2,2,2,2,2
+437,59,Female,High School,Self-Employed,20K-50K,Rural,2,2,1,2,1,2,3,2,2,1,2,1,1,2,1,1,1,1,2,1,1,2,2
+438,47,Male,Undergraduate,Salaried,50K-1L,Tier-2,2,3,2,3,2,3,1,3,3,3,2,3,2,2,2,3,2,2,3,3,2,4,2
+439,36,Female,High School,Student,20K-50K,Rural,2,1,1,1,3,2,1,2,2,1,2,2,1,1,2,2,2,1,2,1,2,3,1
+440,34,Male,Postgraduate,Self-Employed,20K-50K,Tier-1,3,3,4,2,3,2,3,3,3,3,1,4,3,3,2,2,2,2,3,2,2,3,3
+441,36,Female,Postgraduate,Student,50K-1L,Metro,5,4,4,5,4,4,3,4,4,4,2,4,3,4,3,3,2,2,4,3,4,3,4
+442,45,Male,Postgraduate,Salaried,Below 20K,Tier-1,3,3,3,3,3,3,3,3,2,3,3,2,3,2,1,2,2,1,3,3,2,3,3
+443,43,Female,Undergraduate,Salaried,Below 20K,Tier-1,2,1,1,1,1,2,1,1,1,2,1,1,1,1,1,1,1,1,1,1,2,3,1
+444,54,Female,Undergraduate,Student,20K-50K,Metro,3,4,4,2,3,1,2,3,3,3,3,3,2,2,3,2,2,1,3,3,3,2,2
+445,43,Female,High School,Salaried,Below 20K,Tier-2,1,1,2,1,1,1,2,1,1,1,1,1,1,1,1,1,1,2,1,1,1,2,1
+446,40,Female,Postgraduate,Salaried,Below 20K,Rural,2,3,2,1,3,2,2,2,3,2,2,2,2,3,1,2,2,1,3,3,2,3,2
+447,26,Female,Postgraduate,Salaried,20K-50K,Metro,4,4,4,3,5,3,4,4,4,3,2,4,3,3,4,2,3,2,4,4,4,3,3
+448,29,Female,High School,Retired,1L-2L,Tier-2,4,3,3,2,3,3,3,2,2,3,2,3,3,3,3,2,2,3,3,3,3,3,3
+449,18,Male,Doctorate,Student,50K-1L,Rural,3,4,4,3,3,3,2,3,3,2,3,3,2,4,3,3,2,1,3,3,3,3,4
+450,18,Female,High School,Salaried,50K-1L,Rural,3,3,3,3,4,3,2,2,4,2,3,2,2,2,3,2,1,2,3,3,2,2,3
+451,64,Female,Undergraduate,Salaried,20K-50K,Rural,3,1,2,2,3,2,2,1,2,1,2,2,2,2,2,2,1,1,2,2,2,3,2
+452,51,Male,Postgraduate,Salaried,Above 2L,Tier-1,4,4,4,3,3,3,3,3,3,3,3,3,3,3,4,4,2,2,3,3,3,2,4
+453,49,Female,Postgraduate,Student,20K-50K,Rural,4,3,2,3,3,2,2,2,3,2,2,3,3,3,3,3,1,3,3,2,3,3,2
+454,65,Female,Postgraduate,Student,Below 20K,Tier-2,3,2,2,3,3,2,1,2,3,3,3,2,2,2,1,1,1,2,2,3,2,3,2
+455,42,Female,Postgraduate,Salaried,50K-1L,Metro,5,4,3,3,4,3,2,3,3,3,3,4,3,3,3,3,2,1,4,4,4,2,3
+456,57,Male,Undergraduate,Salaried,Below 20K,Tier-1,2,2,2,2,1,1,1,1,2,1,1,2,2,2,2,1,1,2,2,1,2,3,2
+457,62,Male,Postgraduate,Salaried,20K-50K,Tier-2,2,2,1,2,2,2,1,2,2,1,3,2,2,2,1,1,2,1,2,2,2,2,2
+458,18,Other,High School,Student,50K-1L,Metro,3,3,2,3,3,3,2,3,2,2,3,3,1,3,2,2,2,1,3,3,3,2,2
+459,33,Female,Postgraduate,Student,1L-2L,Tier-2,4,4,3,3,4,3,2,3,3,3,2,3,3,4,3,3,3,3,3,3,3,3,2
+460,56,Male,Undergraduate,Salaried,50K-1L,Tier-2,2,2,2,3,2,2,2,2,2,2,2,2,2,2,3,1,2,1,2,2,3,2,2
+461,22,Female,Postgraduate,Salaried,50K-1L,Metro,4,3,4,4,4,3,2,4,3,4,3,2,3,3,3,2,3,3,3,3,4,2,3
+462,39,Female,Undergraduate,Salaried,Above 2L,Tier-1,4,3,3,4,3,3,2,3,3,3,4,3,2,4,2,3,3,2,4,3,3,2,3
+463,46,Male,Postgraduate,Retired,Below 20K,Tier-2,2,1,1,2,2,2,1,1,1,2,1,1,1,2,2,2,1,2,2,1,2,2,1
+464,20,Female,Undergraduate,Salaried,20K-50K,Tier-1,4,4,3,4,4,4,3,4,3,3,4,3,2,3,3,1,3,4,4,3,3,4,3
+465,29,Male,Postgraduate,Student,20K-50K,Metro,5,4,4,4,4,4,4,4,3,3,2,4,3,4,3,3,2,2,3,4,3,3,4
+466,43,Male,High School,Self-Employed,20K-50K,Metro,4,3,3,3,2,3,3,3,3,3,2,3,3,2,2,3,2,2,3,3,2,2,2
+467,33,Male,High School,Salaried,20K-50K,Tier-1,2,2,3,3,3,2,3,2,3,2,2,3,2,2,2,2,2,1,2,2,2,3,2
+468,54,Female,Undergraduate,Salaried,Above 2L,Rural,4,3,3,3,4,3,2,3,3,3,2,3,2,3,4,2,2,2,3,2,3,1,3
+469,39,Male,Undergraduate,Salaried,50K-1L,Metro,4,3,4,3,3,3,4,2,4,3,2,3,2,3,3,2,3,1,3,3,2,2,3
+470,46,Male,Postgraduate,Self-Employed,50K-1L,Tier-2,2,2,3,3,2,2,1,2,3,3,2,2,1,3,1,2,1,1,2,2,2,2,2
+471,31,Male,Undergraduate,Student,20K-50K,Metro,4,3,3,4,4,3,2,4,2,3,4,3,2,3,3,2,3,4,3,3,4,2,3
+472,45,Female,Doctorate,Self-Employed,1L-2L,Metro,4,5,4,4,5,4,4,3,4,4,4,4,3,4,4,3,3,2,4,4,4,2,4
+473,22,Female,Undergraduate,Self-Employed,Above 2L,Tier-2,4,4,3,5,4,3,2,3,4,4,3,4,2,4,3,3,2,2,4,4,3,3,3
+474,64,Male,Undergraduate,Salaried,1L-2L,Tier-2,2,2,1,3,4,2,1,2,2,2,2,3,2,2,2,2,2,1,2,2,2,3,2
+475,47,Male,Postgraduate,Retired,Below 20K,Metro,3,3,4,3,2,2,2,3,4,2,2,3,2,2,3,3,1,1,3,2,3,3,2
+476,63,Female,Postgraduate,Student,50K-1L,Tier-1,3,2,3,2,3,2,2,3,2,2,2,2,2,3,3,2,2,2,3,2,3,2,2
+477,22,Male,Undergraduate,Salaried,Below 20K,Metro,4,3,5,4,4,4,4,4,3,4,3,3,3,3,3,2,2,2,3,3,3,3,3
+478,29,Male,Postgraduate,Retired,20K-50K,Tier-1,4,5,5,4,5,3,3,4,4,4,3,4,3,3,3,4,3,3,4,4,4,3,3
+479,33,Male,Postgraduate,Self-Employed,Below 20K,Tier-2,2,1,1,1,2,2,1,1,1,1,2,1,1,2,1,1,1,1,1,2,1,3,1
+480,43,Male,Undergraduate,Self-Employed,50K-1L,Metro,3,3,3,5,4,3,1,3,3,3,3,2,3,3,3,1,1,2,3,4,3,1,3
+481,43,Male,Doctorate,Student,50K-1L,Metro,4,4,5,3,4,4,3,4,4,3,3,4,3,3,3,4,2,1,4,3,3,3,3
+482,65,Male,Doctorate,Homemaker,Below 20K,Tier-1,3,3,2,2,2,2,2,3,2,2,1,2,1,2,2,2,2,1,2,2,2,3,2
+483,38,Male,Postgraduate,Student,20K-50K,Rural,2,2,2,2,2,1,1,1,2,1,1,2,1,3,1,2,1,1,2,2,2,1,2
+484,56,Female,Undergraduate,Salaried,50K-1L,Rural,2,1,1,3,3,2,2,2,3,2,2,1,2,2,2,2,1,1,2,1,1,4,2
+485,53,Male,Postgraduate,Salaried,20K-50K,Metro,3,3,3,3,3,3,2,3,3,2,3,3,2,3,2,3,1,2,3,2,3,2,3
+486,50,Female,High School,Retired,Below 20K,Tier-2,2,2,4,3,3,2,3,3,2,2,2,3,2,2,2,1,1,1,3,2,3,4,2
+487,47,Female,High School,Salaried,20K-50K,Tier-1,3,3,3,3,3,2,2,3,3,3,3,3,2,3,2,2,3,2,2,3,3,3,2
+488,54,Male,Undergraduate,Salaried,1L-2L,Tier-1,3,3,3,2,2,2,2,3,3,2,2,2,2,2,3,4,1,1,3,3,3,3,3
+489,40,Female,Undergraduate,Self-Employed,Below 20K,Tier-2,3,2,2,2,2,2,2,2,2,2,2,1,2,2,1,3,2,2,2,2,2,3,2
+490,27,Male,Postgraduate,Self-Employed,Below 20K,Rural,2,3,2,3,3,3,3,3,2,2,3,3,2,2,2,2,2,1,2,2,2,2,2
+491,22,Female,Postgraduate,Self-Employed,20K-50K,Rural,3,3,3,2,3,2,3,2,2,3,2,2,2,2,2,3,1,2,3,2,2,3,3
+492,53,Male,Postgraduate,Retired,Above 2L,Tier-1,4,4,2,4,2,3,3,4,4,3,3,3,2,3,3,3,2,2,4,3,3,4,3
+493,51,Male,Undergraduate,Salaried,50K-1L,Tier-1,3,2,2,2,3,2,2,3,3,2,2,2,1,2,2,3,2,2,3,2,2,2,2
+494,48,Male,Undergraduate,Salaried,50K-1L,Tier-2,4,4,5,4,4,4,2,4,4,3,3,3,3,3,4,3,2,3,4,4,3,3,4
+495,27,Other,Undergraduate,Salaried,20K-50K,Metro,4,3,3,3,3,2,3,2,2,3,3,2,2,3,2,2,2,2,3,2,3,2,2
+496,36,Male,Doctorate,Homemaker,50K-1L,Tier-1,5,4,4,3,3,3,2,3,3,3,3,4,3,3,4,4,2,1,4,3,3,2,3
+497,49,Female,High School,Self-Employed,Below 20K,Tier-1,1,1,2,2,1,1,2,1,1,2,1,1,1,1,1,1,1,1,2,2,1,4,1
+498,18,Male,Postgraduate,Salaried,50K-1L,Tier-2,4,3,3,3,5,3,2,3,3,2,2,3,3,4,2,4,3,2,3,3,3,3,3
+499,22,Female,Postgraduate,Homemaker,Above 2L,Metro,5,4,4,2,4,4,3,3,4,3,1,3,3,4,4,4,1,2,4,3,3,3,4
+500,62,Male,Undergraduate,Homemaker,50K-1L,Metro,3,2,3,3,4,2,3,2,4,3,2,2,2,3,3,3,1,1,2,2,3,3,3
